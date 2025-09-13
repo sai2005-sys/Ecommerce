@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quick Database Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 50px; background: #f5f5f5; }
+        .container { max-width: 600px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .test-link { display: inline-block; margin: 10px; padding: 15px 25px; background: #007bff; color: white; text-decoration: none; border-radius: 5px; }
+        .test-link:hover { background: #0056b3; }
+        h1 { color: #333; text-align: center; }
+        .instructions { background: #e8f4fd; padding: 15px; border-radius: 5px; margin: 20px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔧 E-Commerce Database Test</h1>
+        
+        <div class="instructions">
+            <h3>Step 1: Test Database Connection</h3>
+            <p>Click the button below to test if the database connection is working:</p>
+            <a href="http://localhost:8090/ECommerceAppMaven-1.0-SNAPSHOT/test_db.jsp" class="test-link">Test Database Connection</a>
+        </div>
+        
+        <div class="instructions">
+            <h3>Step 2: Test Registration</h3>
+            <p>If the database test works, try registering a new user:</p>
+            <a href="http://localhost:8090/ECommerceAppMaven-1.0-SNAPSHOT/register.jsp" class="test-link">Test Registration</a>
+        </div>
+        
+        <div class="instructions">
+            <h3>Step 3: Test Login</h3>
+            <p>After registration, test the login functionality:</p>
+            <a href="http://localhost:8090/ECommerceAppMaven-1.0-SNAPSHOT/login.jsp" class="test-link">Test Login</a>
+        </div>
+        
+        <div class="instructions">
+            <h3>Step 4: View Products</h3>
+            <p>Test the product catalog:</p>
+            <a href="http://localhost:8090/ECommerceAppMaven-1.0-SNAPSHOT/products" class="test-link">View Products</a>
+        </div>
+        
+        <div class="instructions">
+            <h3>If Tomcat is not running on port 8090:</h3>
+            <p>Try these alternative ports:</p>
+            <a href="http://localhost:8080/ECommerceAppMaven-1.0-SNAPSHOT/test_db.jsp" class="test-link">Port 8080</a>
+            <a href="http://localhost:8081/ECommerceAppMaven-1.0-SNAPSHOT/test_db.jsp" class="test-link">Port 8081</a>
+        </div>
+        
+        <hr>
+        <h3>What to look for:</h3>
+        <ul>
+            <li>✅ <strong>Database Test:</strong> Should show "Database connection successful!" and list users</li>
+            <li>✅ <strong>Registration:</strong> Should redirect to login page after successful registration</li>
+            <li>✅ <strong>Login:</strong> Should redirect to products page after successful login</li>
+            <li>❌ <strong>If errors:</strong> Check the error messages and let me know what you see</li>
+        </ul>
+    </div>
+</body>
+</html>
